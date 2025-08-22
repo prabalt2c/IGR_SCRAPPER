@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "realm-cloud-465308",
+  "private_key_id": "3a987e6daba37c9d240eb3893855717af089e330",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCHO4GePh443whb\n8HCpiOPQ960YdngXbdzzK727L6iOf3oU0sYCnZH4aEVFr0DK0za/UBbFR5UzkrgN\nAVokK/yD4lkB/HO3KzDxAX4cyjh2S3vOKxVl77bMPMxQJxjIz9GxcZMnAANlV07u\nkpHAA8F1zmg0KkQRiramLulfGtRk7BPB/dNNXxoioJACLqslewGfLw1DDGQVCs+s\ntb9vWkryOBfvTZwlnIXdeJ/E9Yv/xEqHEX34X4UqOjd4N0p9kHScFpDGzrHjczO4\nJctEP/DAJh6CfVi9gKSbPu2XmizzDq9L0jc9wha7gscHU1gRUmIteyoOXTsUKuet\nUJoihDFhAgMBAAECggEAA5GY8pWeE48jN9XpCzhPFskqer5Jngiqr4okeCeiUZxg\nmuMTEaeZ3g3WYiflVFTtmW/iIfOpJtLE46b4+4JjqBFVmv1QCnHr2ThaXSUjB1An\npMGzT1zbnJkwJR9bApWlaYLfSMSx0j9TGG2qxf/zX4oCavoAkNvxxQHw668YEs+0\nRT5VKl8iFYXncYdtm7i3rYtUj9K+y4SbwCL/FMzBiO86pRrRORTy+JoGdYzPAcE6\n2yG0btTsK9s/Xyy15MyvaQSLh/fVWdpRVhjNTplH0DrJZEWTrmLOMQ/SCJ+saRkc\nrZbY6qaWHZ7YiNveHtjArycGQkpaVUt7S6sV2h5onwKBgQC9z3UBYo92Rcr1Wkvv\ndgUuSGxuyMfhI46K4S/jsh4QaOzpJj0FEsr6E04VeiEgyDXNK/5tOsk+rq+oqdaw\nOp9A2ZaHBKf6QiIqJZ+Y+6T9sb8eVgsWz+ZXZdcEhwSusjzW9Uk9H8bZF0Yg4mSj\nQdJts0OdEpO64f3J+mxA44NJswKBgQC2Y9QHBqso6MBxOF8yheR8MMq+kzzMBqqi\nFcrNoiv4kLrHH0q2nduHkEqA4cUqFDgHoGmlt4ojI3tHLRkGY2u7PeGTaixxXgRC\n3l0im7SR4T3VUDKdtLDv5uEyyW4Kdi1tqPpu56hiZNDxFf82qoOAvXYHM3/9nuyQ\n6O/RL5ImmwKBgQCQpAeAn6+9LCAmacHV37TA+TWQEnambOcRk9pfg/r+/EYUwSvc\nst50RMPK//9AsPC2waCnchWrK4j2WT4dmv6Cd40KpJSw0zafsX32IUUwggOmxWC7\n6H+Z+CQq8gyyZ2aPU+mUp6NrCR5KrtqLwfvt1p5ekqp6zf4MrUVTCUyhmwKBgHe8\ncaVrK1Jf+nZZm6V/YNBm97LE1lTay4o85Da7EELOQNAYKuRYHZaRk1eo39cQDvhy\nxuiT5YvL71J6uMMI4eC6byxnt2V1YzbC5EGkFpbuV7mCPLhrtvzHhW/h7OvRSWGE\nXWQRkOmHZePfnPw2VL5foux3Ur8dZhB723Ro1nmhAoGAPl9inwhls4SHx/HqolaE\nNdpddEalLt6TBN+8VaNQQoUahyvpskChc2cGvNYBsYuB6sKgowMJvRBoX9QT7Y0w\nNDSqfeyxukQ0Oyc/RSyKs7Iqs1LBbor7SCaP/UP5x0DEBX/0/Wq5gEWYBIyBUlmI\nTs1eumcm63Sip/5ZxrNfJHs=\n-----END PRIVATE KEY-----\n",
+  "client_email": "pub-sub@realm-cloud-465308.iam.gserviceaccount.com",
+  "client_id": "104672937552228819475",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/pub-sub%40realm-cloud-465308.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
