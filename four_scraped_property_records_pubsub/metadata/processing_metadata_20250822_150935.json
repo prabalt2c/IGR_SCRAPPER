@@ -1,0 +1,28 @@
+{
+  "session_info": {
+    "start_time": "2025-08-22T15:09:23.204759",
+    "end_time": "2025-08-22T15:09:35.231571",
+    "session_duration_minutes": null
+  },
+  "processing_stats": {
+    "total_urls_processed": 0,
+    "successful_screenshots": 0,
+    "failed_screenshots": 0,
+    "ip_rotations": 10,
+    "current_batch": 10,
+    "current_ip_batch": 10
+  },
+  "system_config": {
+    "urls_per_ip": 5,
+    "base_output_folder": "four_scraped_property_records_pubsub",
+    "gcs_bucket": "igr-screenshots",
+    "gcs_location": "us-central1",
+    "pubsub_topic": "igr-urls-topic",
+    "pubsub_subscription": "igr-urls-subscription"
+  },
+  "performance_metrics": {
+    "success_rate": null,
+    "average_processing_time_per_url": null,
+    "ip_rotation_frequency": null
+  }
+}
