@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "ken-cloud-436408",
+  "private_key_id": "a7c5eb7265a0c69883d2fb5bd359a707199b4392",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCfmEBQ4Nouj8rR\nCyCOyW3h4NXUOrDL3OIDURo4Sz+ESNKs/Y3lqGRXHURlLLrnDeuFGvqcMQe2zESe\ncebZe7z4LJAXB5muHHUJSPApbSy7pF0IfNifW4pZNAbU4Tpy1lSmCDypM5a2av8T\n1CZozDc+Pr+I37vy+5iB0FHMxbU7fWzx7qp2aqpo3gTSHFYB4yqZFcs+0ak4uw/a\nf8JgVE0/Q+24QB2oTma/gUWiGG2U/LqOnVd7pQfd4Me8HvUgkke66Rd1Qwk1jgo3\nQtjWp7n71Eap3AaUFd/xkD+HqhM/8/fUu+ncNyRyaB+OZNcbzE4AzMs/v+xJFTO+\nwThVFS+jAgMBAAECggEAAXLS0Ukb1y9ZQmjM8gQpr1KomNqy2cQr+FFnS6/XKD62\n9s39reIc4wjczY7zNVSpg2ruxQsm4ZsHW77MlG3B6yi7DWfKwSCjU/hprElAONsc\nOGRVslXqMra9Ac1M3VeiVg1za3+7NEr9UgiWE/5tLpny3W2rxDVSDt+Sq9P25KQn\nnMtRwc4FiLk5Vvq8DbbUfmphAlagsd1x11SyfoGAPembwKDHaH2MXMZZsYFkA7YN\nZwQ4Cxn30olAwyQjGDPuQg2b+3ZlmbffWIDDc9sOsD4cdBI0WZfVoO5p9UV8SZwD\n9QiRAL1HWwB9kipfiGdpssas4zOkvHOV1JspQDdrLQKBgQDbDJBiywQJlV3cdQmV\np0z7sW7Q9fIBaru5XvRPSfh+/TFscyUVhsH2iZKchUgE7WkpXYt1K0Vzh2SbeBxg\n8uSRxF3V/6HzLYKLiH/HxEwUaEVX+GuReHRnkmaAEZbN+uZ+WfhNJTaisnFCcPof\n6P8lTB3lOgmU9XdQn0DevMLN/QKBgQC6hDSDAe3oBOHlkXmYo16lubqXkGZraYRg\nsWWCNNhveEq9tQ+KIZE8WuyqdzpX+D4W3U9mzXajHLYAV2uPXqiQKz//ORIII2Ke\nJ0qCfs7AoespuB0kgAsaXUeieYrjiMcUduFviZ6zHzb1OGkyGBHnItda2YOVeX6i\nszHL+7yWHwKBgQCDgyiQ19iFtHLU8EOf4QEcP+wLcw4oAZ/RbIv7qqqR+4uX1A3Y\nvb5oOTKX3IFfy/YOSsZ2w1MASLKDkPpgzpOiXKYF3GOsL4+oHHyzQEx5GB1B8rkK\nbqpcoI3/qA/FfTSzeWrVTlleFwpe3JufWvEMwIVWYaDtGO7YrbRxxhyjNQKBgGFz\npgQ1Q9qQgn7yDXhlE5S/f/Ck7/57OUFULtdjSRqk3VhVe/MOKtZAI5vFg+Rmvfow\nU8ZA4BXFcIqpInfcW3JIRr3RUcySwHolyVZ5bwlTEI3RtthVVnfF+SG5I4pS8sGM\ng6lFXHf2fT6O5NfZn7EGkULUl13IBxR3UDNmKli9AoGBAMNMIo75HWRrKjxqrGAD\nYSgQzFzNiQ9m7rgjHJD5pAeI9HP7aKhx+nTqWI2Dv9pfpCol93mlxJVklwaELiZ+\nIM4TcKNnF3MSu21EJiB0j635PGJoU465cOCa+AMarWIeWHUApYOMDY/MaVRuxpm6\ncvCmiSjYxdNBqRDEuZdxB7W7\n-----END PRIVATE KEY-----\n",
+  "client_email": "tsbridge-sa@ken-cloud-436408.iam.gserviceaccount.com",
+  "client_id": "111119659098117376753",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/tsbridge-sa%40ken-cloud-436408.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+} 
