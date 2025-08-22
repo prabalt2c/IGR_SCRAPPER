@@ -7,12 +7,26 @@ import os
 from typing import Dict, Any
 
 # ===========================
-# Google Cloud Pub/Sub Configuration
+# Google Cloud Configuration
 # ===========================
 GOOGLE_APPLICATION_CREDENTIALS = "realm-cloud-465308-3a987e6daba3.json"
 PROJECT_ID = "realm-cloud-465308"
 TOPIC_NAME = "igr-urls-topic"
 SUBSCRIPTION_NAME = "igr-urls-subscription"
+
+# ===========================
+# Google Cloud Storage Configuration
+# ===========================
+GCS_BUCKET_NAME = "igr-screenshots"
+# You can change this to your preferred region
+GCS_BUCKET_LOCATION = "us-central1"
+
+# ===========================
+# Google Cloud Storage Configuration
+# ===========================
+GCS_BUCKET_NAME = "igr-screenshots"
+# You can change this to your preferred region
+GCS_BUCKET_LOCATION = "us-central1"
 
 # ===========================
 # MongoDB Configuration

@@ -20,7 +20,8 @@ from config import (
     MONGO_DB,
     MONGO_COLLECTION,
     BATCH_SIZE,
-    MAX_URLS_PER_BATCH
+    MAX_URLS_PER_BATCH,
+    GCS_BUCKET_NAME
 )
 
 # ===========================
@@ -173,8 +174,9 @@ def publish_urls_to_pubsub(publisher, topic_path: str, urls: List[Dict], batch_s
             for url_doc in batch:
                 serializable_url = convert_mongodb_doc_to_serializable(url_doc)
                 serializable_batch.append(serializable_url)
-            
-            print(f"   🔄 Converted {len(serializable_batch)} documents to serializable format")
+
+            print(
+                f"   🔄 Converted {len(serializable_batch)} documents to serializable format")
 
             # Create batch message
             batch_message = {
@@ -192,7 +194,8 @@ def publish_urls_to_pubsub(publisher, topic_path: str, urls: List[Dict], batch_s
                     batch_message, ensure_ascii=False, default=str).encode("utf-8")
             except Exception as e:
                 print(f"   ❌ JSON serialization error: {e}")
-                print(f"   🔄 Skipping batch {batch_id} due to serialization error")
+                print(
+                    f"   🔄 Skipping batch {batch_id} due to serialization error")
                 continue
 
             # Publish to Pub/Sub

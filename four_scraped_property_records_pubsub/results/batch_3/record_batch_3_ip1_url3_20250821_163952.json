@@ -1,0 +1,16 @@
+{
+  "record_id": "batch_3_ip1_url3",
+  "document_url": "https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwOTAwMDAwMDAwMDM5NzM5MDAwMDA0NjcwMjAxOUlT",
+  "year": "2019",
+  "document_type": "करारनामा",
+  "village": "वरळी",
+  "taluka": "मुंबई",
+  "batch_id": "batch_3",
+  "ip_batch_idx": 1,
+  "url_idx": 3,
+  "timestamp": "2025-08-21T16:39:18.358735",
+  "status": "failed",
+  "error_kind": "UnknownError",
+  "error_details": "Error on attempt 3: Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwOTAwMDAwMDAwMDM5NzM5MDAwMDA0NjcwMjAxOUlT\nCall log:\n  - navigating to \"https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwOTAwMDAwMDAwMDM5NzM5MDAwMDA0NjcwMjAxOUlT\", waiting until \"domcontentloaded\"\n",
+  "screenshot_status": "failed_error"
+}

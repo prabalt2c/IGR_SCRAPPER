@@ -16,8 +16,8 @@ def print_banner():
     print("=" * 70)
     print("🚀 IGR Pub/Sub Screenshot System")
     print("=" * 70)
-    print("Streamlined distributed processing: URLs → MongoDB + Pub/Sub → Screenshots")
-    print("with automatic IP rotation (5 URLs per IP)")
+    print("Distributed screenshot processing with Google Cloud Pub/Sub")
+    print("and automatic IP rotation (5 URLs per IP)")
     print("=" * 70)
 
 
@@ -67,6 +67,7 @@ def check_files() -> bool:
 
     required_files = [
         "config.py",
+        "pubsub_publisher.py",
         "fourbrowsers_pubsub.py",
         "linksmongo.py",
         "test_pubsub.py"
@@ -93,7 +94,7 @@ def check_credentials() -> bool:
     """Check if Google Cloud credentials exist"""
     print("\n🔍 Checking Google Cloud credentials...")
 
-    credentials_file = "realm-cloud-465308-3a987e6daba3.json"
+    credentials_file = "ken-cloud-436408-tsbridge-sa.json"
 
     if os.path.exists(credentials_file):
         print(f"   ✅ {credentials_file}")
@@ -130,9 +131,15 @@ def run_test_suite() -> bool:
 
 
 def run_url_extraction() -> bool:
-    """Run URL extraction from IGR website and publish to Pub/Sub"""
-    print("\n📥 Running URL extraction and Pub/Sub publishing...")
-    return run_command([sys.executable, "linksmongo.py"], "URL Extraction + Pub/Sub Publishing")
+    """Run URL extraction from IGR website"""
+    print("\n📥 Running URL extraction...")
+    return run_command([sys.executable, "linksmongo.py"], "URL Extraction")
+
+
+def run_pubsub_publisher() -> bool:
+    """Run Pub/Sub publisher to distribute URLs"""
+    print("\n📤 Running Pub/Sub publisher...")
+    return run_command([sys.executable, "pubsub_publisher.py"], "Pub/Sub Publisher")
 
 
 def run_screenshot_processor() -> bool:
@@ -146,11 +153,12 @@ def show_menu() -> None:
     print("\n📋 Main Menu")
     print("=" * 30)
     print("1. 🔍 Run Test Suite")
-    print("2. 📥 Extract URLs from IGR (MongoDB + Pub/Sub)")
-    print("3. 📸 Process Screenshots (Consume from Pub/Sub)")
-    print("4. 🚀 Run Complete Workflow")
-    print("5. ⚙️ Show Configuration")
-    print("6. 📚 Show Help")
+    print("2. 📥 Extract URLs from IGR")
+    print("3. 📤 Publish URLs to Pub/Sub")
+    print("4. 📸 Process Screenshots (Consume from Pub/Sub)")
+    print("5. 🚀 Run Complete Workflow")
+    print("6. ⚙️ Show Configuration")
+    print("7. 📚 Show Help")
     print("0. 🚪 Exit")
     print("=" * 30)
 
@@ -161,7 +169,8 @@ def run_complete_workflow() -> None:
     print("=" * 40)
 
     steps = [
-        ("URL Extraction + Pub/Sub Publishing", run_url_extraction),
+        ("URL Extraction", run_url_extraction),
+        ("Pub/Sub Publishing", run_pubsub_publisher),
         ("Screenshot Processing", run_screenshot_processor)
     ]
 
@@ -189,16 +198,16 @@ def show_help() -> None:
     print("This system implements a distributed architecture for processing")
     print("IGR (Indian Government Records) URLs with automatic IP rotation.")
     print("\n🏗️ Architecture:")
-    print("  linksmongo.py → MongoDB + Pub/Sub → fourbrowsers_pubsub.py")
+    print("  linksmongo.py → MongoDB → pubsub_publisher.py → Pub/Sub → fourbrowsers_pubsub.py")
     print("\n🔑 Key Features:")
-    print("  • Direct Processing: URLs go to MongoDB and Pub/Sub simultaneously")
     print("  • IP Rotation: Changes IP after every 5 URLs")
     print("  • Batch Processing: Groups URLs for efficiency")
     print("  • Google Cloud Pub/Sub: Distributed message queuing")
     print("  • MongoDB Integration: Persistent storage")
     print("\n📖 Usage:")
-    print("  1. Extract URLs from IGR website (saves to MongoDB + publishes to Pub/Sub)")
-    print("  2. Process URLs with IP rotation (consumes from Pub/Sub)")
+    print("  1. Extract URLs from IGR website")
+    print("  2. Publish URLs to Pub/Sub in batches")
+    print("  3. Process URLs with IP rotation")
     print("\n📁 Output:")
     print("  • Screenshots saved to organized folders")
     print("  • Processing results in JSON format")
@@ -233,7 +242,7 @@ def main():
         show_menu()
 
         try:
-            choice = input("\nEnter your choice (0-6): ").strip()
+            choice = input("\nEnter your choice (0-7): ").strip()
 
             if choice == "0":
                 print("\n👋 Goodbye!")
@@ -243,18 +252,20 @@ def main():
             elif choice == "2":
                 run_url_extraction()
             elif choice == "3":
-                run_screenshot_processor()
+                run_pubsub_publisher()
             elif choice == "4":
-                run_complete_workflow()
+                run_screenshot_processor()
             elif choice == "5":
+                run_complete_workflow()
+            elif choice == "6":
                 print("\n⚙️ Configuration:")
                 subprocess.run([sys.executable, "config.py"])
-            elif choice == "6":
+            elif choice == "7":
                 show_help()
             else:
-                print("❌ Invalid choice. Please enter a number between 0-6.")
+                print("❌ Invalid choice. Please enter a number between 0-7.")
 
-            if choice in ["1", "2", "3", "4"]:
+            if choice in ["1", "2", "3", "4", "5"]:
                 input("\nPress Enter to continue...")
 
         except KeyboardInterrupt:

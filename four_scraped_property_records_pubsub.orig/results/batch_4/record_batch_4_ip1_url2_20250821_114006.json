@@ -1,0 +1,16 @@
+{
+  "record_id": "batch_4_ip1_url2",
+  "document_url": "https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAyMA%3D%3D/MDMxODAwMDAwMDAwMDcyNTczMDAwMDAwOTE1MjAyMElT",
+  "year": "2020",
+  "document_type": "करारनामा",
+  "village": "परेल-शिवडी",
+  "taluka": "मुंबई",
+  "batch_id": "batch_4",
+  "ip_batch_idx": 1,
+  "url_idx": 2,
+  "timestamp": "2025-08-21T11:39:40.248369",
+  "status": "failed",
+  "error_kind": "UnknownError",
+  "error_details": "Error on attempt 3: Target page, context or browser has been closed",
+  "screenshot_status": "failed_error"
+}

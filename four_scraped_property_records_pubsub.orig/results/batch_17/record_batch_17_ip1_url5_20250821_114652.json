@@ -1,0 +1,18 @@
+{
+  "record_id": "batch_17_ip1_url5",
+  "document_url": "https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAyMA%3D%3D/MDMxOTAwMDAwMDAwMDg3NjA0MDAwMDA4ODcwMjAyMElT",
+  "year": "2020",
+  "document_type": "करारनामा",
+  "village": "परेल-शिवडी",
+  "taluka": "मुंबई",
+  "batch_id": "batch_17",
+  "ip_batch_idx": 1,
+  "url_idx": 5,
+  "timestamp": "2025-08-21T11:46:40.183398",
+  "screenshot_page1": "four_scraped_property_records_pubsub/screenshots/batch_17/browserbatch1_batch_17_ip1_url5_page1.png",
+  "screenshot_page2": "not_available",
+  "status": "success",
+  "error_kind": "",
+  "screenshot_status": "completed",
+  "scrape_timestamp": "2025-08-21T11:46:52.867980"
+}

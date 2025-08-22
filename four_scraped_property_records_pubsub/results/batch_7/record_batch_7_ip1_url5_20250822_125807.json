@@ -1,0 +1,19 @@
+{
+  "record_id": "batch_7_ip1_url5",
+  "document_url": "https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAyMg%3D%3D/MDUwOTAwMDAwMDAwMDYxOTAzMDAwMDA4NTc3MjAyMklT",
+  "year": "2022",
+  "document_type": "करारनामा",
+  "village": "वरळी",
+  "taluka": "मुंबई",
+  "batch_id": "batch_7",
+  "ip_batch_idx": 1,
+  "url_idx": 5,
+  "timestamp": "2025-08-22T12:57:54.274051",
+  "screenshot_page1": "four_scraped_property_records_pubsub/screenshots/batch_7/browserbatch1_batch_7_ip1_url5_page1.png",
+  "gcs_url_page1": "https://storage.googleapis.com/igr-screenshots/screenshots/batch_7/batch_7_ip1_url5_page1.png",
+  "screenshot_page2": "not_available",
+  "status": "success",
+  "error_kind": "",
+  "screenshot_status": "completed",
+  "scrape_timestamp": "2025-08-22T12:58:07.530248"
+}

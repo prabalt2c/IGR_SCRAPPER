@@ -1,0 +1,16 @@
+{
+  "record_id": "batch_1_ip1_url1",
+  "document_url": "https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDMxOTAwMDAwMDAwMDgxNTUwMDAwMDExNzM1MjAxOUlT",
+  "year": "2019",
+  "document_type": "करारनामा",
+  "village": "वरळी",
+  "taluka": "मुंबई",
+  "batch_id": "batch_1",
+  "ip_batch_idx": 1,
+  "url_idx": 1,
+  "timestamp": "2025-08-21T15:01:22.821496",
+  "status": "failed",
+  "error_kind": "UnknownError",
+  "error_details": "Error on attempt 3: name 'batch_id' is not defined",
+  "screenshot_status": "failed_error"
+}

@@ -48,6 +48,7 @@ model = genai.GenerativeModel(
 
 # --- Helper Functions ---
 
+
 def prepare_image_for_gemini(image_path: str) -> list:
     """
     Validates an image path and prepares it for the Gemini API.
@@ -66,6 +67,7 @@ def prepare_image_for_gemini(image_path: str) -> list:
         raise FileNotFoundError(f"Image not found: {image_path}")
     return [{"mime_type": "image/png", "data": img.read_bytes()}]
 
+
 def get_gemini_ocr_output(image_path: str, system_prompt: str, user_prompt: str) -> tuple:
     """
     Sends an image and prompts to the Gemini model for OCR and returns the response.
@@ -83,12 +85,19 @@ def get_gemini_ocr_output(image_path: str, system_prompt: str, user_prompt: str)
 
     response = model.generate_content(input_prompt)
 
-    input_tokens = response.usage_metadata.prompt_token_count
-    output_tokens = response.usage_metadata.candidates_token_count
+    # Handle missing usage_metadata gracefully
+    try:
+        input_tokens = response.usage_metadata.prompt_token_count
+        output_tokens = response.usage_metadata.candidates_token_count
+    except AttributeError:
+        # Newer versions of Google AI library don't have usage_metadata
+        input_tokens = 0
+        output_tokens = 0
 
     return response.text, input_tokens, output_tokens
 
 # --- Main Function for Text Extraction ---
+
 
 def extract_text_from_image(image_path: str) -> dict:
     """

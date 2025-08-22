@@ -8,4 +8,5 @@ lxml
 selenium-wire
 google-generativeai
 google-cloud-pubsub
+google-cloud-storage
 google-auth

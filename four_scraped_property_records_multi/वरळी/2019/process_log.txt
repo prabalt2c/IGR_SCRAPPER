@@ -1,0 +1,85 @@
+[2025-08-21 14:24:32] 🌟 ===== PHASE 1: Initial Login & Record Extraction =====
+[2025-08-21 14:24:35] 🌐 Navigating to: https://pay2igr.igrmaharashtra.gov.in/eDisplay/Propertydetails/index
+[2025-08-21 14:24:41] 
+--- Attempt 1 solving CAPTCHA ---
+[2025-08-21 14:24:55] ✅ CAPTCHA solved successfully!
+[2025-08-21 14:24:56] 
+🔍 Starting record extraction phase...
+[2025-08-21 14:24:56] 🔍 Extracting record details from table...
+[2025-08-21 14:24:56]    Found 25 table rows
+[2025-08-21 14:24:56]    ✅ Extracted record 1: 11735
+[2025-08-21 14:24:56]    ✅ Extracted record 2: 9760
+[2025-08-21 14:24:56]    ✅ Extracted record 3: 8544
+[2025-08-21 14:24:56]    ✅ Extracted record 4: 12572
+[2025-08-21 14:24:56]    ✅ Extracted record 5: 12573
+[2025-08-21 14:24:56]    ✅ Extracted record 6: 10630
+[2025-08-21 14:24:56]    ✅ Extracted record 7: 10160
+[2025-08-21 14:24:56]    ✅ Extracted record 8: 3355
+[2025-08-21 14:24:56]    ✅ Extracted record 9: 3357
+[2025-08-21 14:24:56]    ✅ Extracted record 10: 3177
+[2025-08-21 14:24:56]    ✅ Extracted record 11: 3180
+[2025-08-21 14:24:56]    ✅ Extracted record 12: 3402
+[2025-08-21 14:24:56]    ✅ Extracted record 13: 4670
+[2025-08-21 14:24:56]    ✅ Extracted record 14: 4978
+[2025-08-21 14:24:56]    ✅ Extracted record 15: 3900
+[2025-08-21 14:24:56]    ✅ Extracted record 16: 3260
+[2025-08-21 14:24:56]    ✅ Extracted record 17: 2243
+[2025-08-21 14:24:56]    ✅ Extracted record 18: 8546
+[2025-08-21 14:24:56]    ✅ Extracted record 19: 7891
+[2025-08-21 14:24:56]    ✅ Extracted record 20: 1809
+[2025-08-21 14:24:56]    ✅ Extracted record 21: 1105
+[2025-08-21 14:24:56]    ✅ Extracted record 22: 6656
+[2025-08-21 14:24:56]    ✅ Extracted record 23: 6750
+[2025-08-21 14:24:56]    ✅ Extracted record 24: 12053
+[2025-08-21 14:24:56]    ✅ Extracted record 25: 4312
+[2025-08-21 14:24:56] ✅ Successfully extracted 25 records
+[2025-08-21 14:24:56] ✅ Extracted 25 records from table
+[2025-08-21 14:24:57] 
+🌟 ===== PHASE 2: Multi-Browser Processing =====
+[2025-08-21 14:24:57] 📊 Records with URLs: 25
+[2025-08-21 14:24:57] 📊 Records without URLs: 0
+[2025-08-21 14:24:57] 🚀 Starting 4 browser instances for parallel processing...
+[2025-08-21 14:24:57] [Browser-1] 🚀 Starting browser 1 with 7 records
+[2025-08-21 14:24:57] [Browser-2] 🚀 Starting browser 2 with 7 records
+[2025-08-21 14:24:57] [Browser-4] 🚀 Starting browser 4 with 4 records
+[2025-08-21 14:24:57] [Browser-3] 🚀 Starting browser 3 with 7 records
+[2025-08-21 14:24:59] [Browser-3] ✅ Browser 3 launched successfully
+[2025-08-21 14:24:59] [Browser-2] ✅ Browser 2 launched successfully
+[2025-08-21 14:24:59] [Browser-4] ✅ Browser 4 launched successfully
+[2025-08-21 14:24:59] [Browser-1] ✅ Browser 1 launched successfully
+[2025-08-21 14:24:59] [Browser-2] --- Processing Record 1/7 (ID: record_8) ---
+[2025-08-21 14:24:59] [Browser-3] --- Processing Record 1/7 (ID: record_15) ---
+[2025-08-21 14:24:59] [Browser-4] --- Processing Record 1/4 (ID: record_22) ---
+[2025-08-21 14:24:59] [Browser-1] --- Processing Record 1/7 (ID: record_1) ---
+[2025-08-21 14:24:59] [Browser-2] 📸 Scraping record_8 (Attempt 1/3): https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwODAwMDAwMDAwMDQzMTY0MDAwMDAzMzU1MjAxOUlT
+[2025-08-21 14:24:59] [Browser-3] 📸 Scraping record_15 (Attempt 1/3): https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwOTAwMDAwMDAwMDM5MzczMDAwMDAzOTAwMjAxOUlT
+[2025-08-21 14:24:59] [Browser-4] 📸 Scraping record_22 (Attempt 1/3): https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwODAwMDAwMDAwMDQ2NjQ3MDAwMDA2NjU2MjAxOUlT
+[2025-08-21 14:24:59] [Browser-1] 📸 Scraping record_1 (Attempt 1/3): https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDMxOTAwMDAwMDAwMDgxNTUwMDAwMDExNzM1MjAxOUlT
+[2025-08-21 14:25:10] [Browser-3]    ✅ Page 1 screenshot saved: four_scraped_property_records_multi/वरळी/2019/screenshots/browser3_record_15_page1.png
+[2025-08-21 14:25:10] [Browser-3]    ✅ Successfully scraped record_15
+[2025-08-21 14:25:11] [Browser-3] --- Processing Record 2/7 (ID: record_16) ---
+[2025-08-21 14:25:11] [Browser-3] 📸 Scraping record_16 (Attempt 1/3): https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwODAwMDAwMDAwMDQzMTA2MDAwMDAzMjYwMjAxOUlT
+[2025-08-21 14:25:12] [Browser-2]    ✅ Page 1 screenshot saved: four_scraped_property_records_multi/वरळी/2019/screenshots/browser2_record_8_page1.png
+[2025-08-21 14:25:12] [Browser-2]    ✅ Successfully scraped record_8
+[2025-08-21 14:25:12] [Browser-4]    ✅ Page 1 screenshot saved: four_scraped_property_records_multi/वरळी/2019/screenshots/browser4_record_22_page1.png
+[2025-08-21 14:25:12] [Browser-4]    ✅ Successfully scraped record_22
+[2025-08-21 14:25:13] [Browser-2] --- Processing Record 2/7 (ID: record_9) ---
+[2025-08-21 14:25:13] [Browser-2] 📸 Scraping record_9 (Attempt 1/3): https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwODAwMDAwMDAwMDQ0MzU4MDAwMDAzMzU3MjAxOUlT
+[2025-08-21 14:25:13] [Browser-4] --- Processing Record 2/4 (ID: record_23) ---
+[2025-08-21 14:25:13] [Browser-4] 📸 Scraping record_23 (Attempt 1/3): https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwODAwMDAwMDAwMDQ2NzA4MDAwMDA2NzUwMjAxOUlT
+[2025-08-21 14:25:22] [Browser-3]    ✅ Page 1 screenshot saved: four_scraped_property_records_multi/वरळी/2019/screenshots/browser3_record_16_page1.png
+[2025-08-21 14:25:22] [Browser-3]    ✅ Successfully scraped record_16
+[2025-08-21 14:25:22] [Browser-2]    ✅ Page 1 screenshot saved: four_scraped_property_records_multi/वरळी/2019/screenshots/browser2_record_9_page1.png
+[2025-08-21 14:25:22] [Browser-2]    ✅ Successfully scraped record_9
+[2025-08-21 14:25:23] [Browser-3] --- Processing Record 3/7 (ID: record_17) ---
+[2025-08-21 14:25:23] [Browser-3] 📸 Scraping record_17 (Attempt 1/3): https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwODAwMDAwMDAwMDQzNTYzMDAwMDAyMjQzMjAxOUlT
+[2025-08-21 14:25:23] [Browser-2] --- Processing Record 3/7 (ID: record_10) ---
+[2025-08-21 14:25:23] [Browser-2] 📸 Scraping record_10 (Attempt 1/3): https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwODAwMDAwMDAwMDQ0MjM3MDAwMDAzMTc3MjAxOUlT
+[2025-08-21 14:25:24] [Browser-4]    ✅ Page 1 screenshot saved: four_scraped_property_records_multi/वरळी/2019/screenshots/browser4_record_23_page1.png
+[2025-08-21 14:25:24] [Browser-4]    ✅ Successfully scraped record_23
+[2025-08-21 14:25:25] [Browser-4] --- Processing Record 3/4 (ID: record_24) ---
+[2025-08-21 14:25:25] [Browser-4] 📸 Scraping record_24 (Attempt 1/3): https://pay2igr.igrmaharashtra.gov.in/eDisplay/propertydetails/indexii/MjAxOQ%3D%3D/MDUwODAwMDAwMDAwMDQ5OTY2MDAwMDEyMDUzMjAxOUlT
+[2025-08-21 14:25:29] [Browser-1] ❌ Record record_1: UnknownError - Error on attempt 1: BrowserContext.new_page: Target page, context or browser has been closed
+[2025-08-21 14:25:30] [Browser-4] ❌ Record record_24: UnknownError - Error on attempt 1: Page.goto: Connection closed while reading from the driver
+[2025-08-21 14:25:34] [Browser-3] ❌ Record record_17: UnknownError - Error on attempt 1: Page.screenshot: Connection closed while reading from the driver
+[2025-08-21 14:25:34] [Browser-2] ❌ Record record_10: UnknownError - Error on attempt 1: Page.screenshot: Connection closed while reading from the driver
