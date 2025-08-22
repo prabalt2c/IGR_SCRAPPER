@@ -746,7 +746,7 @@ if __name__ == "__main__":
         # Add a delay between years to avoid overwhelming the server
         if year < END_YEAR:
             print(f"⏳ Waiting 10 seconds before processing next year...")
-            time.sleep(10)
+            time.sleep(10) 
 
     print(
         f"\n🎉 Completed processing all years from {START_YEAR} to {END_YEAR}")
